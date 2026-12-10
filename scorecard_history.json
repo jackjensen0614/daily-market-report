@@ -11483,6 +11483,122 @@
           "grade_reason_advanced": "Bullish thesis confirmed with conviction: +3.99% \u2014 strong follow-through."
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "graded_at": "2026-12-10T03:58:37-05:00",
+      "entries": [
+        {
+          "ticker": "CHTR",
+          "rationale": "Led gainers at +11.5% to $178.39 yesterday.",
+          "bias": "bullish",
+          "actual_pct": 2.062900357173192,
+          "verdict": "HIT",
+          "letter_grade": "B",
+          "grade_reason": "Bullish thesis worked: +2.06% \u2014 direction right, solid magnitude.",
+          "grade_reason_standard": "We said this stock would go up, and it did (+2.06%). Good call.",
+          "grade_reason_advanced": "Bullish thesis worked: +2.06% \u2014 direction right, solid magnitude."
+        },
+        {
+          "ticker": "LYFT",
+          "rationale": "Led losers at -6.9% to $15.41 yesterday.",
+          "bias": "bearish",
+          "actual_pct": 2.2712549314431314,
+          "verdict": "MISS",
+          "letter_grade": "F",
+          "grade_reason": "Bearish thesis broke: +2.27% \u2014 moved sharply against the call.",
+          "grade_reason_standard": "We said this stock would go down, but it went the other way a lot (+2.27%). Bad call.",
+          "grade_reason_advanced": "Bearish thesis broke: +2.27% \u2014 moved sharply against the call."
+        },
+        {
+          "ticker": "NVDA",
+          "rationale": "Most active at $33.58B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": 2.2793829508354677,
+          "verdict": "MISS",
+          "letter_grade": "F",
+          "grade_reason": "Bearish thesis broke: +2.28% \u2014 moved sharply against the call.",
+          "grade_reason_standard": "We said this stock would go down, but it went the other way a lot (+2.28%). Bad call.",
+          "grade_reason_advanced": "Bearish thesis broke: +2.28% \u2014 moved sharply against the call."
+        },
+        {
+          "ticker": "SPY",
+          "rationale": "Most active at $33.27B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 0.05384265507822184,
+          "verdict": "FLAT",
+          "letter_grade": "C",
+          "grade_reason": "Bullish call closed mildly correct: +0.05% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go up. It barely moved the right way (+0.05%). Right idea, but weak.",
+          "grade_reason_advanced": "Bullish call closed mildly correct: +0.05% \u2014 direction right, conviction lacking."
+        },
+        {
+          "ticker": "MU",
+          "rationale": "Most active at $32.71B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": 11.11478462936342,
+          "verdict": "MISS",
+          "letter_grade": "F",
+          "grade_reason": "Bearish thesis broke: +11.11% \u2014 moved sharply against the call.",
+          "grade_reason_standard": "We said this stock would go down, but it went the other way a lot (+11.11%). Bad call.",
+          "grade_reason_advanced": "Bearish thesis broke: +11.11% \u2014 moved sharply against the call."
+        },
+        {
+          "ticker": "QQQ",
+          "rationale": "Most active at $28.43B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 0.6094873396174944,
+          "verdict": "FLAT",
+          "letter_grade": "C",
+          "grade_reason": "Bullish call closed mildly correct: +0.61% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go up. It barely moved the right way (+0.61%). Right idea, but weak.",
+          "grade_reason_advanced": "Bullish call closed mildly correct: +0.61% \u2014 direction right, conviction lacking."
+        },
+        {
+          "ticker": "TSLA",
+          "rationale": "Most active at $13.90B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -4.299430399925024,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bearish thesis confirmed with conviction: -4.30% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go down, and it went down a lot (-4.30%). Great call.",
+          "grade_reason_advanced": "Bearish thesis confirmed with conviction: -4.30% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "MSFT",
+          "rationale": "Most active at $12.39B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": -3.9821317815666357,
+          "verdict": "MISS",
+          "letter_grade": "F",
+          "grade_reason": "Bullish thesis broke: -3.98% \u2014 moved sharply against the call.",
+          "grade_reason_standard": "We said this stock would go up, but it went the other way a lot (-3.98%). Bad call.",
+          "grade_reason_advanced": "Bullish thesis broke: -3.98% \u2014 moved sharply against the call."
+        },
+        {
+          "ticker": "AAPL",
+          "rationale": "Most active at $10.83B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": -0.5027535208778857,
+          "verdict": "FLAT",
+          "letter_grade": "D",
+          "grade_reason": "Bullish thesis underwhelmed: -0.50% \u2014 wrong direction, contained.",
+          "grade_reason_standard": "We said this stock would go up, but it went the other way a little (-0.50%). Wrong, but only by a little.",
+          "grade_reason_advanced": "Bullish thesis underwhelmed: -0.50% \u2014 wrong direction, contained."
+        },
+        {
+          "ticker": "AVGO",
+          "rationale": "Most active at $10.64B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 1.387638268713312,
+          "verdict": "HIT",
+          "letter_grade": "C",
+          "grade_reason": "Bullish call closed mildly correct: +1.39% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go up. It barely moved the right way (+1.39%). Right idea, but weak.",
+          "grade_reason_advanced": "Bullish call closed mildly correct: +1.39% \u2014 direction right, conviction lacking."
+        }
+      ]
     }
   ]
 }
