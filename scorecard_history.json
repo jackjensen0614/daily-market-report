@@ -12179,6 +12179,122 @@
           "grade_reason_advanced": "Bearish thesis broke: +4.03% \u2014 moved sharply against the call."
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "graded_at": "2026-12-17T12:28:44-05:00",
+      "entries": [
+        {
+          "ticker": "SOXL",
+          "rationale": "Led gainers at +20.5% to $43.34 yesterday.",
+          "bias": "bullish",
+          "actual_pct": 20.59233254316623,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +20.59% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+20.59%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +20.59% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "SQQQ",
+          "rationale": "Led losers at -11.1% to $42.38 yesterday.",
+          "bias": "bearish",
+          "actual_pct": -11.09966452915022,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bearish thesis confirmed with conviction: -11.10% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go down, and it went down a lot (-11.10%). Great call.",
+          "grade_reason_advanced": "Bearish thesis confirmed with conviction: -11.10% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "NVDA",
+          "rationale": "Most active at $26.90B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 9.944836654958525,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +9.94% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+9.94%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +9.94% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "SPY",
+          "rationale": "Most active at $24.05B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 2.7339610767297327,
+          "verdict": "HIT",
+          "letter_grade": "B",
+          "grade_reason": "Bullish thesis worked: +2.73% \u2014 direction right, solid magnitude.",
+          "grade_reason_standard": "We said this stock would go up, and it did (+2.73%). Good call.",
+          "grade_reason_advanced": "Bullish thesis worked: +2.73% \u2014 direction right, solid magnitude."
+        },
+        {
+          "ticker": "MU",
+          "rationale": "Most active at $18.26B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 4.429466022488287,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +4.43% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+4.43%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +4.43% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "QQQ",
+          "rationale": "Most active at $16.82B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 3.7217842318300427,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +3.72% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+3.72%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +3.72% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "AMD",
+          "rationale": "Most active at $6.89B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 8.766639953293904,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +8.77% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+8.77%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +8.77% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "AAPL",
+          "rationale": "Most active at $6.30B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 0.7930906941246677,
+          "verdict": "FLAT",
+          "letter_grade": "C",
+          "grade_reason": "Bullish call closed mildly correct: +0.79% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go up. It barely moved the right way (+0.79%). Right idea, but weak.",
+          "grade_reason_advanced": "Bullish call closed mildly correct: +0.79% \u2014 direction right, conviction lacking."
+        },
+        {
+          "ticker": "AVGO",
+          "rationale": "Most active at $6.03B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 5.669849346319014,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +5.67% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+5.67%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +5.67% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "META",
+          "rationale": "Most active at $6.03B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bullish",
+          "actual_pct": 4.368581735441925,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +4.37% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+4.37%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +4.37% \u2014 strong follow-through."
+        }
+      ]
     }
   ]
 }
