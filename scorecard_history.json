@@ -12762,7 +12762,7 @@
     },
     {
       "date": "2026-12-24",
-      "graded_at": "2026-12-24T13:06:10-05:00",
+      "graded_at": "2026-12-24T19:34:43-05:00",
       "entries": [
         {
           "ticker": "MSTR",
@@ -12779,7 +12779,7 @@
           "ticker": "SPY",
           "rationale": "Most active at $16.91B dollar volume \u2014 elevated institutional flow.",
           "bias": "bullish",
-          "actual_pct": 0.7856352475449937,
+          "actual_pct": 0.7883527596668015,
           "verdict": "FLAT",
           "letter_grade": "C",
           "grade_reason": "Bullish call closed mildly correct: +0.79% \u2014 direction right, conviction lacking.",
@@ -12834,12 +12834,12 @@
           "ticker": "SOXL",
           "rationale": "Most active at $4.19B dollar volume \u2014 elevated institutional flow.",
           "bias": "bearish",
-          "actual_pct": -3.0134775495298682,
+          "actual_pct": -3.196002006692722,
           "verdict": "HIT",
           "letter_grade": "A",
-          "grade_reason": "Bearish thesis confirmed with conviction: -3.01% \u2014 strong follow-through.",
-          "grade_reason_standard": "We said this stock would go down, and it went down a lot (-3.01%). Great call.",
-          "grade_reason_advanced": "Bearish thesis confirmed with conviction: -3.01% \u2014 strong follow-through."
+          "grade_reason": "Bearish thesis confirmed with conviction: -3.20% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go down, and it went down a lot (-3.20%). Great call.",
+          "grade_reason_advanced": "Bearish thesis confirmed with conviction: -3.20% \u2014 strong follow-through."
         },
         {
           "ticker": "AMD",
