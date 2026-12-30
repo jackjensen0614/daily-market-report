@@ -13107,6 +13107,122 @@
           "grade_reason_advanced": "Bearish call closed mildly correct: -1.39% \u2014 direction right, conviction lacking."
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "graded_at": "2026-12-30T13:53:57-05:00",
+      "entries": [
+        {
+          "ticker": "BB",
+          "rationale": "Led gainers at +11.7% to $14.46 yesterday.",
+          "bias": "bullish",
+          "actual_pct": 11.583011753612677,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bullish thesis confirmed with conviction: +11.58% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go up, and it went up a lot (+11.58%). Great call.",
+          "grade_reason_advanced": "Bullish thesis confirmed with conviction: +11.58% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "DJT",
+          "rationale": "Led losers at -9.6% to $1.65 yesterday.",
+          "bias": "bearish",
+          "actual_pct": -9.562845214297583,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bearish thesis confirmed with conviction: -9.56% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go down, and it went down a lot (-9.56%). Great call.",
+          "grade_reason_advanced": "Bearish thesis confirmed with conviction: -9.56% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "SPY",
+          "rationale": "Most active at $13.93B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -0.9702440046661508,
+          "verdict": "FLAT",
+          "letter_grade": "C",
+          "grade_reason": "Bearish call closed mildly correct: -0.97% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go down. It barely moved the right way (-0.97%). Right idea, but weak.",
+          "grade_reason_advanced": "Bearish call closed mildly correct: -0.97% \u2014 direction right, conviction lacking."
+        },
+        {
+          "ticker": "NVDA",
+          "rationale": "Most active at $12.55B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -2.7192902305306683,
+          "verdict": "HIT",
+          "letter_grade": "B",
+          "grade_reason": "Bearish thesis worked: -2.72% \u2014 direction right, solid magnitude.",
+          "grade_reason_standard": "We said this stock would go down, and it did (-2.72%). Good call.",
+          "grade_reason_advanced": "Bearish thesis worked: -2.72% \u2014 direction right, solid magnitude."
+        },
+        {
+          "ticker": "MU",
+          "rationale": "Most active at $11.77B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -2.0249860724854516,
+          "verdict": "HIT",
+          "letter_grade": "B",
+          "grade_reason": "Bearish thesis worked: -2.02% \u2014 direction right, solid magnitude.",
+          "grade_reason_standard": "We said this stock would go down, and it did (-2.02%). Good call.",
+          "grade_reason_advanced": "Bearish thesis worked: -2.02% \u2014 direction right, solid magnitude."
+        },
+        {
+          "ticker": "QQQ",
+          "rationale": "Most active at $10.02B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -0.9722548380712049,
+          "verdict": "FLAT",
+          "letter_grade": "C",
+          "grade_reason": "Bearish call closed mildly correct: -0.97% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go down. It barely moved the right way (-0.97%). Right idea, but weak.",
+          "grade_reason_advanced": "Bearish call closed mildly correct: -0.97% \u2014 direction right, conviction lacking."
+        },
+        {
+          "ticker": "TSLA",
+          "rationale": "Most active at $4.42B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -0.10799969755636983,
+          "verdict": "FLAT",
+          "letter_grade": "C",
+          "grade_reason": "Bearish call closed mildly correct: -0.11% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go down. It barely moved the right way (-0.11%). Right idea, but weak.",
+          "grade_reason_advanced": "Bearish call closed mildly correct: -0.11% \u2014 direction right, conviction lacking."
+        },
+        {
+          "ticker": "SOXL",
+          "rationale": "Most active at $3.93B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -4.852151258486035,
+          "verdict": "HIT",
+          "letter_grade": "A",
+          "grade_reason": "Bearish thesis confirmed with conviction: -4.85% \u2014 strong follow-through.",
+          "grade_reason_standard": "We said this stock would go down, and it went down a lot (-4.85%). Great call.",
+          "grade_reason_advanced": "Bearish thesis confirmed with conviction: -4.85% \u2014 strong follow-through."
+        },
+        {
+          "ticker": "META",
+          "rationale": "Most active at $3.84B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -2.8459827419118295,
+          "verdict": "HIT",
+          "letter_grade": "B",
+          "grade_reason": "Bearish thesis worked: -2.85% \u2014 direction right, solid magnitude.",
+          "grade_reason_standard": "We said this stock would go down, and it did (-2.85%). Good call.",
+          "grade_reason_advanced": "Bearish thesis worked: -2.85% \u2014 direction right, solid magnitude."
+        },
+        {
+          "ticker": "AAPL",
+          "rationale": "Most active at $3.75B dollar volume \u2014 elevated institutional flow.",
+          "bias": "bearish",
+          "actual_pct": -1.339547520464507,
+          "verdict": "HIT",
+          "letter_grade": "C",
+          "grade_reason": "Bearish call closed mildly correct: -1.34% \u2014 direction right, conviction lacking.",
+          "grade_reason_standard": "We said this stock would go down. It barely moved the right way (-1.34%). Right idea, but weak.",
+          "grade_reason_advanced": "Bearish call closed mildly correct: -1.34% \u2014 direction right, conviction lacking."
+        }
+      ]
     }
   ]
 }
